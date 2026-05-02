@@ -1,0 +1,13 @@
+# --- PyTorch + CUDA 12.1 Specific Install ---
+# This ensures you get the GPU-enabled binaries for your hardware
+torch
+torchvision
+
+# --- Core Dependencies ---
+numpy
+scikit-image
+
+# --- Pip-specific Dependencies ---
+dominate
+Pillow
+wandb
